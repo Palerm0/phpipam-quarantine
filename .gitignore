@@ -1,0 +1,34 @@
+# Backup files created by post-update.sh
+*.bak
+*.bak-*
+*.orig
+*~
+
+# Editor swap/temp files
+*.swp
+*.swo
+.*.swp
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.idea/
+.vscode/
+*.sublime-*
+
+# Logs
+*.log
+logs/
+
+# Local environment / config overrides
+.env
+.env.local
+config.local.php
+
+# Dependencies (if we ever add composer)
+vendor/
+composer.lock
+
+# Test artifacts
+/tests/coverage/
+*.phpunit.cache
